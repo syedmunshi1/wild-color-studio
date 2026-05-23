@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Wild Color Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HOME SCREEN ============ -->
+  <section id="screen-home" class="screen active">
+    <header class="top-bar">
+      <h1 class="logo">🎨 Wild Color Studio</h1>
+      <button class="btn btn-zoo" data-go="gallery">🦁 My Zoo</button>
+    </header>
+    <p class="subtitle">Pick someone to color!</p>
+    <div id="animal-grid" class="animal-grid"></div>
+  </section>
+
+  <!-- ============ COLORING SCREEN ============ -->
+  <section id="screen-color" class="screen">
+    <header class="top-bar">
+      <button class="btn btn-back" data-go="home">⬅ Back</button>
+      <h2 id="color-title" class="screen-title">Color me!</h2>
+      <div class="top-actions">
+        <button class="btn btn-reset" id="btn-reset">↺ Reset</button>
+        <button class="btn btn-save" id="btn-save">⭐ Save to Zoo</button>
+      </div>
+    </header>
+
+    <div class="canvas-wrap">
+      <div id="svg-stage" class="svg-stage"></div>
+    </div>
+
+    <div id="palette" class="palette"></div>
+  </section>
+
+  <!-- ============ GALLERY SCREEN ============ -->
+  <section id="screen-gallery" class="screen">
+    <header class="top-bar">
+      <button class="btn btn-back" data-go="home">⬅ Back</button>
+      <h2 class="screen-title">🦁 My Zoo</h2>
+      <span class="spacer"></span>
+    </header>
+    <p id="gallery-empty" class="subtitle">Your zoo is empty. Go color an animal and save it!</p>
+    <div id="gallery-grid" class="gallery-grid"></div>
+  </section>
+
+  <!-- little toast for save confirmation -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
